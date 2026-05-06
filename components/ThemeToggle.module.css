@@ -1,0 +1,23 @@
+.toggle {
+  background: transparent;
+  border: none;
+  color: var(--color-text);
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s, color 0.3s;
+  padding: 0.25rem;
+}
+
+.toggle:hover {
+  transform: scale(1.15);
+  color: var(--color-primary); /* hijau lembut hanya saat hover */
+}
+
+@media (max-width: 600px) {
+  .toggle {
+    font-size: 1.2rem;
+  }
+}
